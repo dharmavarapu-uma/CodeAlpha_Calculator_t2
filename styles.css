@@ -1,0 +1,45 @@
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  background-color:black;
+  font-family: Arial, sans-serif;
+}
+
+.callculatter{
+    justify-content: center;
+    border: solid gray;
+    border-radius: 10px ;
+    box-shadow: 10px 5px 50px rgb(0, 68, 255);
+    height: 300px;
+    width: 200px;
+}
+
+#display{
+    height: 35px;
+    width: 180px;
+    margin-left: 6px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 10px;
+    background-color: aqua;
+    color: black;
+    font-size: 24px;
+    text-align: right;
+
+}
+
+button{
+    height: 35px;
+    width: 30px;
+    margin-left: 10px;
+    margin-top: 10px; 
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: black;
+    color: aqua;
+    transition:  0.3s;
+}
+
